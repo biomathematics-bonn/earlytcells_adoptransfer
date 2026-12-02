@@ -42,7 +42,7 @@ figure tables of the folder READMEs. Approximate run times on <hardware>:
 
 ## License
 
-<e.g. MIT License – see `LICENSE`>
+MIT License – see `LICENSE`
 
 ## Data availability
 
