@@ -36,7 +36,7 @@ figure tables of the folder READMEs. Approximate run times on <hardware>:
 
 | Folder | Run time |
 |---|---|
-| `scrnaseq_gitlab/` | less than an hour for longitudinal scorn-seq, 15 mins for TCR, 1-2 h for reanalysis of human data |
+| `scrnaseq_gitlab/` | less than an hour for longitudinal scrna-seq, 15 mins for TCR, 1-2 h for reanalysis of human sc-data |
 | `xenium_gitlab/` | 1-2 h (with recomputation of whole UMAP ca 6h)  |
 | `mathematical_modelling/` | 1 run approx 1-5min (depending on model and initial values) |
 
