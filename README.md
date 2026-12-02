@@ -21,8 +21,7 @@ and are not part of this repository.
 
 ## System requirements and installation
 
-* **Operating system:** Linux x86-64 (tested on <OS, e.g. Ubuntu 22.04>). The environment files were exported on
-  Linux and contain Linux-specific packages.
+* **Operating system:** Linux x86-64; tested on Ubuntu 22.04.5 LTS (server) and Ubuntu 24.04.5 LTS (workstation). The environment files were exported on Linux and contain Linux-specific packages.
 * **Software:** conda / mamba. Every folder contains the conda environment(s) used for its analyses with exact
   package versions (see the folder README); create them with `conda env create -f <file>.yml`. Typical installation
   time: about 30–60 min per environment.
@@ -37,8 +36,8 @@ figure tables of the folder READMEs. Approximate run times on <hardware>:
 
 | Folder | Run time |
 |---|---|
-| `scrnaseq_gitlab/` | <`less than an hour`>|
-| `xenium_gitlab/` | <`1-2 h`> |
+| `scrnaseq_gitlab/` | less than an hour|
+| `xenium_gitlab/` | 1-2 h |
 | `mathematical_modelling/` | <…> |
 
 ## License
