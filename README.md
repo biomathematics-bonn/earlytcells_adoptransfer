@@ -26,8 +26,7 @@ and are not part of this repository.
 * **Software:** conda / mamba. Every folder contains the conda environment(s) used for its analyses with exact
   package versions (see the folder README); create them with `conda env create -f <file>.yml`. Typical installation
   time: about 30–60 min per environment.
-* **Hardware:** no special hardware and no GPU required; <RAM> GB RAM recommended for the Xenium analysis
-  (~1.5 million cells), <RAM> GB for the scRNA-seq analysis.
+* **Hardware:** no special hardware and no GPU required; for the Xenium analysis (~1.5 million cells), TCR analysis, and reanalysis of the human data, script were run on a Linux server with 512 GB RAM. The longitudial scRNA seq data was run on a Linux computer with 80GB RAM.
 
 ## Running the code and expected output
 
@@ -38,8 +37,8 @@ figure tables of the folder READMEs. Approximate run times on <hardware>:
 
 | Folder | Run time |
 |---|---|
-| `scrnaseq_gitlab/` | <…> |
-| `xenium_gitlab/` | <…> |
+| `scrnaseq_gitlab/` | <`less than an hour`>|
+| `xenium_gitlab/` | <`1-2 h`> |
 | `mathematical_modelling/` | <…> |
 
 ## License
@@ -50,8 +49,7 @@ figure tables of the folder READMEs. Approximate run times on <hardware>:
 
 | Data set | Repository | Accession |
 |---|---|---|
-| scRNA-seq time course (GEX + ADT), raw data | GEO | GSE______ *(pending)* |
-| scRNA-seq time course, processed Seurat object | Zenodo | [10.5281/zenodo.23803468](https://doi.org/10.5281/zenodo.23803468) |
+| scRNA-seq time course, processed Seurat object | Zenodo | |
 | GEX + TCR + hashtags, CD62L/KLF2-sorted naive CD4 T cells | GEO | GSE354524 |
 | Xenium In Situ (two slides, raw and processed) | GEO | GSE354577 |
 | Human CD4 T-cell reference (Terekhova et al.) | Synapse | syn49637038 |
