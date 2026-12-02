@@ -25,7 +25,7 @@ and are not part of this repository.
 * **Software:** conda / mamba. Every folder contains the conda environment(s) used for its analyses with exact
   package versions (see the folder README); create them with `conda env create -f <file>.yml`. Typical installation
   time: about 30–60 min per environment.
-* **Hardware:** no special hardware and no GPU required; for the Xenium analysis (~1.5 million cells), TCR analysis, and reanalysis of the human data, script were run on a Linux server with 512 GB RAM. The longitudial scRNA seq data was run on a Linux computer with 80GB RAM.
+* **Hardware:** no special hardware and no GPU required; for the Xenium analysis (~1.5 million cells), TCR analysis, reanalysis of the human data, and mathematical modelling scripts were run on a Linux server with 512 GB RAM. The longitudial scRNA seq data was run on a Linux computer with 80GB RAM.
 
 ## Running the code and expected output
 
@@ -36,9 +36,9 @@ figure tables of the folder READMEs. Approximate run times on <hardware>:
 
 | Folder | Run time |
 |---|---|
-| `scrnaseq_gitlab/` | less than an hour|
-| `xenium_gitlab/` | 1-2 h |
-| `mathematical_modelling/` | <…> |
+| `scrnaseq_gitlab/` | less than an hour for longitudinal scorn-seq, 15 mins for TCR, 1-2 h for reanalysis of human data |
+| `xenium_gitlab/` | 1-2 h (with recomputation of whole UMAP ca 6h)  |
+| `mathematical_modelling/` | 1 run approx 1-5min (depending on model and initial values) |
 
 ## License
 
