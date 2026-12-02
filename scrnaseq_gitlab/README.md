@@ -64,9 +64,9 @@ panel prefix are supporting plots that are not in the manuscript.
 | Suppl. Fig. 5a | Top genes of dual- vs single-TCR cells per population | 05 | `SuppFig5a_DotPlot_dualTCR_DEGs_per_population.pdf` |
 | Suppl. Fig. 5b | UMAP coloured by Seurat cluster (human) | 06 | `SuppFig5b_UMAP_naive_clusters.pdf` |
 
-Flow cytometry (Fig. 1, 3b, 5b–c, 6e–f, 7, Suppl. Fig. 1, 3a, 6) and the mathematical model (Fig. 3c–e,
-Suppl. Fig. 3b, Suppl. Tables 2–3) are not part of this repository. Xenium panels (Fig. 4, Suppl. Fig. 4): see the
-Xenium repository.
+Flow cytometry (Fig. 1, 3b, 5b–c, 6e–f, 7, Suppl. Fig. 1, 3a, 6) is not part of this repository.
+Mathematical model (Fig. 3c–e, Suppl. Fig. 3b, Suppl. Tables 2–3): see `../mathematical_modelling/`.
+Xenium panels (Fig. 4, Suppl. Fig. 4): see `../xenium_gitlab/`.
 
 ## What each step does
 
@@ -88,7 +88,23 @@ Xenium repository.
 
 ## Environment
 
-01–04: R with Seurat v4 (conda environments *Seurat_toolbox2* / *Seurat_V4*), `dplyr`, `tidyverse`, `ggplot2`,
-`patchwork`, `cowplot`, `msigdbr`, `DT`; `scDblFinder` and `BiocParallel` for step 2.
-05–06: R 4.3 with Seurat v5 (Jupyter kernel *Seurat V5*), `scRepertoire`, `tidyverse`, `patchwork`,
-`emmeans`; `umap-learn` (Python, via `reticulate`) for the reference UMAP model in 05.
+Conda environments (exact versions, as tested), in this folder:
+
+| Environment file | Used for | Key versions |
+|---|---|---|
+| `Seurat_V4_transcriptome.yml` | 01, 03, 04 | R 4.0.5, Seurat 4.1.1, msigdbr 7.5.1 |
+| `Seurat_V4_transcriptome_doublet.yml` | 02 (doublet detection) | R 4.0.5, Seurat 4.1.1, scDblFinder 1.4.0 |
+| `Seurat_V5_TCR.yml` | 05, 06 (Jupyter kernel) | R 4.3.1, Seurat 5.0.1, scRepertoire 1.12.0, emmeans 1.11.2 |
+
+```bash
+conda env create -f Seurat_V4_transcriptome.yml -n scrna_v4          # 01, 03, 04
+conda env create -f Seurat_V4_transcriptome_doublet.yml -n scrna_dbl # 02
+conda env create -f Seurat_V5_TCR.yml -n scrna_tcr                    # 05, 06
+conda activate scrna_tcr
+R -e 'IRkernel::installspec(name = "scrna_tcr", displayname = "R - scrna_tcr")'   # Jupyter kernel for 05/06
+```
+
+Notebook 05 computes the reference UMAP model with `umap-learn` (Python, via `reticulate`), which is not part of the
+exported environment: `pip install umap-learn` into the Python used by `reticulate`.
+
+The exports were made on Linux x86-64 and were tested there only.

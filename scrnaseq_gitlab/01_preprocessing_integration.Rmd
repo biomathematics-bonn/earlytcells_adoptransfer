@@ -30,7 +30,7 @@ Next: `02_doublet_detection.R`, then `03_clustering_TB_annotation.Rmd`.
 
 # Setup
 
-Conda environment: *Seurat_toolbox2*.
+Conda environment: `Seurat_V4_transcriptome.yml` (R 4.0.5, Seurat 4.1.1).
 
 ```{r setup, include = FALSE}
 knitr::opts_chunk$set(message = FALSE, warning = FALSE, fig.width = 5, fig.height = 4)

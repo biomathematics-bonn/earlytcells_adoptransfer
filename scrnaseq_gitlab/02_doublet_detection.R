@@ -5,7 +5,7 @@
 # Output: DoubletScanner_scTfh23.csv (per-cell scDblFinder class / score),
 #         read in by 03_clustering_TB_annotation.Rmd
 #
-# Run in a separate conda environment with scDblFinder (package version conflicts with
+# Run in the separate conda environment `Seurat_V4_transcriptome_doublet.yml` (scDblFinder; package conflicts with
 # the Seurat environment). Doublets are called per sample (samples = "orig.ident").
 # Reference: https://bioconductor.org/packages/3.17/bioc/vignettes/scDblFinder/inst/doc/scDblFinder.html
 # ============================================================

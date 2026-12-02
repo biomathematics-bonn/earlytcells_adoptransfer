@@ -50,7 +50,7 @@ All other figures (`F_*`, `Tcell_module_scores*`, `F_Enrichment_*`) are supporti
 
 # Setup
 
-Conda environment: *Seurat_V4*.
+Conda environment: `Seurat_V4_transcriptome.yml` (R 4.0.5, Seurat 4.1.1).
 
 ## knitr options
 
