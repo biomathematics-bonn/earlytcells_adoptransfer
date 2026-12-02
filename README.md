@@ -19,11 +19,39 @@ prefix (e.g. `Fig4c_...pdf`).
 Flow-cytometry data (Fig. 1, 3b, 5b–c, 6e–f, 7; Suppl. Fig. 1, 3a, 6) were analysed with FlowJo / GraphPad Prism
 and are not part of this repository.
 
+## System requirements and installation
+
+* **Operating system:** Linux x86-64 (tested on <OS, e.g. Ubuntu 22.04>). The environment files were exported on
+  Linux and contain Linux-specific packages.
+* **Software:** conda / mamba. Every folder contains the conda environment(s) used for its analyses with exact
+  package versions (see the folder README); create them with `conda env create -f <file>.yml`. Typical installation
+  time: about 30–60 min per environment.
+* **Hardware:** no special hardware and no GPU required; <RAM> GB RAM recommended for the Xenium analysis
+  (~1.5 million cells), <RAM> GB for the scRNA-seq analysis.
+
+## Running the code and expected output
+
+The scripts are the analysis code of this study, not a general-purpose software tool. They run on the data deposited
+for this study (see *Data availability*), which serve as input; no separate demo data set is provided. Run the scripts
+of each folder in the order given in its README. The expected outputs are the figure panels and tables listed in the
+figure tables of the folder READMEs. Approximate run times on <hardware>:
+
+| Folder | Run time |
+|---|---|
+| `scrnaseq_gitlab/` | <…> |
+| `xenium_gitlab/` | <…> |
+| `mathematical_modelling/` | <…> |
+
+## License
+
+<e.g. MIT License – see `LICENSE`>
+
 ## Data availability
 
 | Data set | Repository | Accession |
 |---|---|---|
-| scRNA-seq time course (GEX + ADT) | zenodo |
+| scRNA-seq time course (GEX + ADT), raw data | GEO | GSE______ *(pending)* |
+| scRNA-seq time course, processed Seurat object | Zenodo | [10.5281/zenodo.23803468](https://doi.org/10.5281/zenodo.23803468) |
 | GEX + TCR + hashtags, CD62L/KLF2-sorted naive CD4 T cells | GEO | GSE354524 |
 | Xenium In Situ (two slides, raw and processed) | GEO | GSE354577 |
 | Human CD4 T-cell reference (Terekhova et al.) | Synapse | syn49637038 |
