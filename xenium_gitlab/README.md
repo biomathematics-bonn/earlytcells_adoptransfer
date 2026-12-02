@@ -12,7 +12,6 @@ Raw and processed data: GEO (Xenium series, see manuscript).
 | 3 | `Xenium_Run1_02_annotation.ipynb` | `20251009_Run1_reSeg_QC.h5ad` | `ALLcells_run1.h5ad`, `20260417_TBcells_subannotated.h5ad` |
 | 4 | `Xenium_Run2_02_annotation.ipynb` | `20251009_Run2_reSeg_QC.h5ad` | `20261019_ALLcells_run2.h5ad`, `20260520_TBcells_run2.h5ad` |
 | 5 | `Xenium_03_TB_border_combined.ipynb` | the four files from 3 and 4 | Fig. 4b–g, Suppl. Fig. 4a/b (PDF/PNG) and per-section tables (CSV) |
-| – | `schematics/SuppFig4c_make_qc_segments.py` | – | Suppl. Fig. 4c (scheme; needs `cairosvg`) |
 
 All paths are relative (`BASE_DIR = ".."`) and are set in the second code cell of every notebook.
 Expected layout (adapt `BASE_DIR` if your data live elsewhere):
@@ -63,10 +62,19 @@ the notebooks are QC / supporting plots that are not in the manuscript.
 | Fig. 4i | Expression profiles across the T–B border per day | **not yet in the repository** | – |
 | Suppl. Fig. 4a | Cell-type annotation of all sections | `Xenium_03` (3) | `SuppFig4a_Fig4b_<run>_spatial_celltypes.pdf/.png` |
 | Suppl. Fig. 4b | UMAP coloured by cell type | `Xenium_03` (3) | `LN_umap_heatmaps/SuppFig4b_UMAP_celltypes_<section>.pdf` |
-| Suppl. Fig. 4c | Segment-QC criteria (scheme) | `schematics/SuppFig4c_make_qc_segments.py` | `SuppFig4c_QC_segment_exclusion_criteria.svg/.pdf/.png` |
+| Suppl. Fig. 4c | Segment-QC criteria (scheme) | – (drawn) | – |
 | Suppl. Table 4/5 | Xenium custom panel / marker genes | marker lists in the 02 notebooks | – |
 
 ## Environment
 
-Python 3 with `scanpy`, `squidpy`, `anndata`, `spatialdata-io`, `numpy`, `pandas`, `scipy`, `scikit-image`,
-`matplotlib`, `seaborn`.
+Conda environment used for all notebooks (exact versions, as tested): `Squidpy.yml`
+(Python 3.10.18, scanpy 1.11.4, squidpy 1.6.5, anndata 0.11.4, spatialdata 0.4.0, spatialdata-io 0.2.0 via pip).
+
+```bash
+conda env create -f Squidpy.yml -n xenium_analysis
+conda activate xenium_analysis
+jupyter lab
+```
+
+The export contains Linux-specific packages (e.g. CUDA libraries); it was tested on Linux x86-64 only. A GPU is not
+required.
